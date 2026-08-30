@@ -1,0 +1,70 @@
+export const site = {
+  name: "Rawson Realty",
+  legalName: "Rawson Realty L.L.C.",
+  shortName: "Rawson",
+  tagline: "Emerald Coast. Elevated.",
+  ownership: "Family owned and operated",
+  description:
+    "Family owned and operated real estate brokerage on the Emerald Coast. Gulf-front condos, Sandestin homes, and South Walton cottages — represented personally by broker-owner Jessie Rawson.",
+  phone: "850.259.9176",
+  phoneHref: "tel:+18502599176",
+  email: "jdianarawson@gmail.com",
+  emailHref: "mailto:jdianarawson@gmail.com",
+  address: {
+    line1: "495 Grand Boulevard Ste. 206",
+    city: "Miramar Beach",
+    state: "FL",
+    zip: "32550",
+    maps: "https://maps.google.com/?q=495+Grand+Boulevard+206+Miramar+Beach+FL+32550",
+  },
+  hours: "By appointment, seven days",
+  broker: "Jessie Rawson",
+  brokerTitle: "Broker-Realtor",
+  serviceAreas: [
+    "Emerald Coast",
+    "Miramar Beach",
+    "Destin",
+    "Santa Rosa Beach",
+    "Sandestin",
+    "30A",
+  ],
+  mls: {
+    name: "Emerald Coast MLS",
+    shortName: "ECMLS",
+    association: "Emerald Coast Association of REALTORS®",
+    searchUrl: "https://emeraldcoasthomesonline.com/",
+    updated: "August 30, 2026",
+    disclaimer:
+      "Listing information is provided by Emerald Coast MLS and the Emerald Coast Association of REALTORS®. Information is deemed reliable but not guaranteed and should be independently verified. Rawson Realty L.L.C. does not host a private listing inventory on this site. Search the live association feed for current homes. © 2026 Emerald Coast MLS, Inc. Equal Housing Opportunity.",
+  },
+} as const;
+
+export const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  name: site.legalName,
+  url: "https://rawsonrealty.grok.me",
+  telephone: "+18502599176",
+  email: site.email,
+  description: site.description,
+  slogan: site.ownership,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.address.line1,
+    addressLocality: site.address.city,
+    addressRegion: site.address.state,
+    postalCode: site.address.zip,
+    addressCountry: "US",
+  },
+  areaServed: site.serviceAreas.map((name) => ({
+    "@type": "City",
+    name,
+  })),
+  employee: {
+    "@type": "Person",
+    name: site.broker,
+    jobTitle: site.brokerTitle,
+    email: site.email,
+    telephone: "+18502599176",
+  },
+};

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/about",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "About | Rawson Realty L.L.C.",
+      "hasCanvas": false,
+      "bodyTextLen": 2246,
+      "bodyTextHash": "dd80935ea962646f7b731881851dac102dfc2695b1998bddb860adb205e0d6db",
+      "bodyTextPrefix": "Skip to content RAWSON REALTY MLS Search Neighborhoods Buy Sell ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/about.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "About | Rawson Realty L.L.C.",
+      "hasCanvas": false,
+      "bodyTextLen": 2185,
+      "bodyTextHash": "26832f28bcbe24ed874a268e28c5a0c6cb26ee222eb276508d38ee785c4fd70d",
+      "bodyTextPrefix": "Skip to content RAWSON REALTY THE BROKERAGE A family practice on",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/about-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/about.json"
+}

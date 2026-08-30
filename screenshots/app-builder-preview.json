@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Rawson Realty L.L.C. | Miramar Beach, Florida",
+      "hasCanvas": false,
+      "bodyTextLen": 2710,
+      "bodyTextHash": "44bfbce8a4f851600f5942c0d003825a2b9a84eb53081d735ec2f70e5054881b",
+      "bodyTextPrefix": "Skip to content RAWSON REALTY MLS Search Neighborhoods Buy Sell ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Rawson Realty L.L.C. | Miramar Beach, Florida",
+      "hasCanvas": false,
+      "bodyTextLen": 2649,
+      "bodyTextHash": "8b61f785ddcd079ab6bacacea1164127b05a81bcfc96d94829fc3ba99df2368d",
+      "bodyTextPrefix": "Skip to content RAWSON REALTY FAMILY OWNED AND OPERATED · MIRAMA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

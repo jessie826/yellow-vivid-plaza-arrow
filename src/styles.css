@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f0e8;
+  --color-paper-deep: #e8e0d4;
+  --color-sand: #d9cbb6;
+  --color-ink: #1c2a32;
+  --color-ink-soft: #2c3c46;
+  --color-navy: #0a1628;
+  --color-gold: #c4a35a;
+  --color-gulf: #2f5d61;
+  --color-gulf-light: #4a7d80;
+  --color-foam: #fbf8f3;
+  --color-muted: #6b6358;
+  --color-line: #d4cbbd;
+  --color-danger: #8f3d32;
+
+  --color-background: #f4f0e8;
+  --color-foreground: #1c2a32;
+  --color-border: #d4cbbd;
+  --color-card: #fbf8f3;
+  --color-ring: #2f5d61;
+  --color-muted-foreground: #6b6358;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Outfit", "Segoe UI", system-ui, sans-serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.5rem;
+
+  --aspect-photo: 3 / 2;
+  --aspect-wide: 16 / 9;
+
+  --shadow-soft: 0 18px 40px -28px rgb(28 42 50 / 0.35);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-gulf);
+    color: var(--color-foam);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
